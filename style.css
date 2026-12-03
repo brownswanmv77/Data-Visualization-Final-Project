@@ -1,0 +1,25 @@
+/* Heading 1 Style */
+h1{
+   text-align: center;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   font-size: 50pt;
+}
+/* Heading 3 Style*/
+h3{
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 25pt;
+}
+/* Body Style*/
+body{
+   background-color:aliceblue;
+}
+/* Tooltip Style*/
+.tooltip{
+   position: absolute;
+   opacity: 0;
+   background-color: white;
+   border-color: black;
+   padding: 8px;
+   border-radius: 10px;
+   font-family: monospace;
+}
