@@ -6,7 +6,7 @@ Project: The Marvel Cinematic Universe (MCU) Data Visual - MCU's Opening Weekend
 
 Description: The data visual depicts the movies in the MCU when examining the relationship between the opening weekend versus the worldwide box office with information also including the phases.
 
-Live Demo: 
+Live Demo: https://brownswanmv77.github.io/Data-Visualization-Final-Project/
 
 Built with: Javascript (specifically D3.js), CSS/HTML (specifically for developing and styling the webpage containing the data visual)
 
